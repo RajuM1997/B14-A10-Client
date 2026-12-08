@@ -1,0 +1,13 @@
+import Link from 'next/link';
+
+export default function PaymentFailedPage() {
+  return (
+    <div className="mx-auto max-w-lg px-4 py-24 text-center">
+      <h1 className="text-3xl font-bold text-rose-400">Payment Failed</h1>
+      <p className="mt-3 text-sm text-zinc-400">Your payment could not be processed. No charges were made.</p>
+      <Link href="/cart" className="mt-6 inline-block rounded-xl bg-indigo-600 px-6 py-2.5 text-sm font-semibold text-white">
+        Return to Cart
+      </Link>
+    </div>
+  );
+}
